@@ -1,0 +1,22 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# IPFS/OrbitDB local repos
+.ipfs/
+ipfs-repo*/
+ipfs-repo/
+ipfs-repo-v2/
+ipfs-repo-browser/
+
+# Docker image archives and other large binaries
+*.tar
+*.zip
+
+# Node/npm (if you add tooling later)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+

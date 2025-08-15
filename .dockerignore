@@ -1,0 +1,13 @@
+.git
+.github
+node_modules
+.ipfs
+ipfs-repo*
+*.tar
+*.zip
+.vscode
+.DS_Store
+Thumbs.db
+.gitignore
+Dockerfile
+.dockerignore

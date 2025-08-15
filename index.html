@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berlin Wanderlust</title>
+    <script src="https://cdn.jsdelivr.net/npm/ipfs-core/dist/index.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/orbit-db/dist/orbitdb.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="portfolio-layout">
+        <!-- LEFT HERO PANEL (Sticky) -->
+        <div class="hero-panel">
+            <h1>Berlin Moments</h1>
+            <p class="hero-description">
+                A personal collection of moments and memories captured during my travels through the vibrant streets of Berlin.
+            </p>
+            <div class="search-container"> <!-- NEW -->
+                <input type="search" id="search-input" placeholder="Search by tag (e.g., food)">
+            </div>
+            <div class="action-buttons">
+                <button id="capture-button" disabled>📸 Capture Moment</button>
+                <label for="upload-input" class="button button-secondary">⬆️ Upload Photo</label>
+                <input type="file" id="upload-input" accept="image/*" style="display: none;">
+            </div>
+        </div>
+
+        <!-- RIGHT GALLERY PANEL (Scrollable) -->
+        <div class="gallery-panel">
+            <div id="photo-gallery">
+                <!-- Saved photos will be displayed here -->
+            </div>
+        </div>
+    <div id="capture-modal" class="modal">
+        <div class="modal-content-capture">
+            <video id="camera-feed" autoplay playsinline></video>
+            <button id="take-photo-btn" class="button">Take Photo</button>
+            <button id="cancel-capture-btn" class="button button-secondary">Cancel</button>
+        </div>
+    </div>
+    </main>
+
+        <!-- PHOTO PREVIEW CONTAINER - Remains hidden initially, shown after capture/upload -->
+        <div id="photo-preview-container" style="display:none;">
+            <h2>Review Moment</h2>
+            <canvas id="photo-canvas" style="display:none;"></canvas>
+            <img id="photo-preview" alt="Captured Moment" style="max-width:100%;">
+            <input type="text" id="tag-input" placeholder="Add tags (e.g., Brandenburg Gate, sunny)">
+            <button id="save-button">Save Moment</button> <!-- NEW BUTTON TEXT -->
+            <button id="retake-button">Retake</button> <!-- NEW BUTTON TEXT -->
+        </div>
+    </div>
+
+    <!-- Full-screen photo viewer modal -->
+    <div id="fullscreen-modal" class="modal">
+        <span class="close-button">&times;</span>
+        <img id="modal-image" src="" alt="Full size photo">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
